@@ -24,7 +24,7 @@ def main():
         return 1
     if not 1 <= len(text) <= 160:
         print(
-            "error: entry text length %d outside 1-160 characters" % len(text),
+            "error: entry text is %d characters, must be 1-160" % len(text),
             file=sys.stderr,
         )
         return 1
